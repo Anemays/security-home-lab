@@ -1,0 +1,66 @@
+[
+  {
+    "timestamp": "2026-12-30T21:33:13.828+0000",
+    "agent": {
+      "id": "001",
+      "name": "ubuntu-target",
+      "ip": "192.168.56.101"
+    },
+    "rule": {
+      "id": "5763",
+      "level": 10,
+      "description": "sshd: brute force trying to get access to the system. Authentication failed.",
+      "frequency": 8,
+      "timeframe": null,
+      "mitre": {
+        "id": [
+          "T1110"
+        ],
+        "tactic": [
+          "Credential Access"
+        ],
+        "technique": [
+          "Brute Force"
+        ]
+      }
+    },
+    "data": {
+      "srcip": "192.168.56.103",
+      "dstuser": "ubuntu",
+      "srcport": "59860"
+    },
+    "location": "journald"
+  },
+  {
+    "timestamp": "2026-12-30T21:34:42.346+0000",
+    "agent": {
+      "id": "001",
+      "name": "ubuntu-target",
+      "ip": "192.168.56.101"
+    },
+    "rule": {
+      "id": "5763",
+      "level": 10,
+      "description": "sshd: brute force trying to get access to the system. Authentication failed.",
+      "frequency": 8,
+      "timeframe": null,
+      "mitre": {
+        "id": [
+          "T1110"
+        ],
+        "tactic": [
+          "Credential Access"
+        ],
+        "technique": [
+          "Brute Force"
+        ]
+      }
+    },
+    "data": {
+      "srcip": "192.168.56.103",
+      "dstuser": "ubuntu",
+      "srcport": "60034"
+    },
+    "location": "journald"
+  }
+]

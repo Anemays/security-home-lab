@@ -1,0 +1,31 @@
+# Endpoint log verification for ubuntu-target (192.168.56.101), collected 2026-12-31 from journalctl -u ssh.
+# Endpoint clock uses UTC.
+# The first batch (12 failures) was logged at 19:22 because the endpoint clock was still skewed;
+# the clock was corrected before the second round, which was logged at 21:34.
+# Original log lines include the prefix "sshd-session[PID]:"; the PID is removed here.
+# Failed password entries for user ubuntu from 192.168.56.103: 24
+# Accepted (successful login) entries from 192.168.56.103: 0
+Dec 30 19:22:26 ubuntu-server: Failed password for ubuntu from 192.168.56.103 port 59850 ssh2
+Dec 30 19:22:26 ubuntu-server: Failed password for ubuntu from 192.168.56.103 port 59848 ssh2
+Dec 30 19:22:26 ubuntu-server: Failed password for ubuntu from 192.168.56.103 port 59862 ssh2
+Dec 30 19:22:27 ubuntu-server: Failed password for ubuntu from 192.168.56.103 port 59860 ssh2
+Dec 30 19:22:29 ubuntu-server: Failed password for ubuntu from 192.168.56.103 port 59862 ssh2
+Dec 30 19:22:29 ubuntu-server: Failed password for ubuntu from 192.168.56.103 port 59848 ssh2
+Dec 30 19:22:30 ubuntu-server: Failed password for ubuntu from 192.168.56.103 port 59850 ssh2
+Dec 30 19:22:30 ubuntu-server: Failed password for ubuntu from 192.168.56.103 port 59860 ssh2
+Dec 30 19:22:32 ubuntu-server: Failed password for ubuntu from 192.168.56.103 port 59860 ssh2
+Dec 30 19:22:33 ubuntu-server: Failed password for ubuntu from 192.168.56.103 port 59862 ssh2
+Dec 30 19:22:33 ubuntu-server: Failed password for ubuntu from 192.168.56.103 port 59848 ssh2
+Dec 30 19:22:33 ubuntu-server: Failed password for ubuntu from 192.168.56.103 port 59850 ssh2
+Dec 30 21:34:38 ubuntu-server: Failed password for ubuntu from 192.168.56.103 port 60010 ssh2
+Dec 30 21:34:38 ubuntu-server: Failed password for ubuntu from 192.168.56.103 port 60008 ssh2
+Dec 30 21:34:38 ubuntu-server: Failed password for ubuntu from 192.168.56.103 port 60030 ssh2
+Dec 30 21:34:39 ubuntu-server: Failed password for ubuntu from 192.168.56.103 port 60034 ssh2
+Dec 30 21:34:39 ubuntu-server: Failed password for ubuntu from 192.168.56.103 port 60010 ssh2
+Dec 30 21:34:39 ubuntu-server: Failed password for ubuntu from 192.168.56.103 port 60030 ssh2
+Dec 30 21:34:40 ubuntu-server: Failed password for ubuntu from 192.168.56.103 port 60008 ssh2
+Dec 30 21:34:43 ubuntu-server: Failed password for ubuntu from 192.168.56.103 port 60030 ssh2
+Dec 30 21:34:43 ubuntu-server: Failed password for ubuntu from 192.168.56.103 port 60008 ssh2
+Dec 30 21:34:44 ubuntu-server: Failed password for ubuntu from 192.168.56.103 port 60010 ssh2
+Dec 30 21:34:44 ubuntu-server: Failed password for ubuntu from 192.168.56.103 port 60034 ssh2
+Dec 30 21:34:48 ubuntu-server: Failed password for ubuntu from 192.168.56.103 port 60034 ssh2
